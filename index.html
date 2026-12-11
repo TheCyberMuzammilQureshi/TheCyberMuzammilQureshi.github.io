@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f4f5f7">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080B0D'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23B4232C' stroke-opacity='.7' stroke-width='2'/%3E%3Cpath d='M16 22l14 10-14 10' fill='none' stroke='%23B4232C' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M36 44h14' stroke='%23B4232C' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080B0D'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%236B45B2' stroke-opacity='.8' stroke-width='2'/%3E%3Cpath d='M16 22l14 10-14 10' fill='none' stroke='%236B45B2' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M36 44h14' stroke='%236B45B2' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
   <meta name="description" content="Muzammil Jabbar Qureshi is a Software Engineering graduate transitioning from game development into cybersecurity, building evidence toward purple team operations through red team, blue team, digital forensics and reverse engineering labs.">
   <meta property="og:title" content="Muzammil Jabbar Qureshi — Cybersecurity &amp; Purple Teaming">
   <meta property="og:description" content="Software engineering → game development → cybersecurity → purple teaming. Labs, detection studies and digital forensics work from Rawalpindi, Pakistan.">
@@ -16,6 +16,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (() => {
+      let savedTheme;
+      try { savedTheme = localStorage.getItem('portfolio-theme'); } catch {}
+      const theme = savedTheme === 'dark' || savedTheme === 'light'
+        ? savedTheme
+        : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#101017' : '#f4f5f7';
+    })();
+  </script>
   <style>
     :root{color-scheme:dark;--bg:#080b0b;--surface:#0e1312;--surface-2:#121918;--ink:#edf5f1;--muted:#a0aea7;--quiet:#738078;--line:#26332d;--green:#00d992;--blue:#67b6ff;--warm:#c5d0ca;--max:1180px;--nav-h:72px;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 22px)}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(rgba(137,170,151,.12) .7px,transparent .7px);background-size:27px 27px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 64%)}a{color:inherit;text-decoration:none}button,input{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.eyebrow{display:flex;align-items:center;gap:10px;font:500 11px/1.4 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--green)}.eyebrow:before{content:"";width:18px;height:1px;background:currentColor}.muted{color:var(--muted)}.quiet{color:var(--quiet)}.mono{font-family:var(--mono)}.section{padding:104px 0;border-top:1px solid rgba(119,145,128,.17)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:44px}.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.045em;font-weight:560;margin:12px 0 0}.section-head p{max-width:470px;margin:0;color:var(--muted);font-size:14px}.topbar{position:sticky;z-index:50;top:0;height:var(--nav-h);background:rgba(8,11,11,.91);backdrop-filter:blur(14px);border-bottom:1px solid rgba(119,145,128,.2)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px;white-space:nowrap;font-weight:640;letter-spacing:-.025em}.brand-mark{display:grid;place-items:center;width:30px;height:30px;border:1px solid rgba(0,217,146,.55);color:var(--green);font:600 13px var(--mono);box-shadow:0 0 18px rgba(0,217,146,.08)}.nav-links{display:flex;align-items:center;gap:21px;color:#b6c2bc;font-size:12px}.nav-links a{transition:color .2s}.nav-links a:hover,.nav-links a.active{color:var(--green)}.nav-contact{padding:8px 12px;border:1px solid var(--line);font:500 11px var(--mono);color:var(--green)}.menu-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);color:var(--ink);background:transparent}
@@ -189,14 +200,15 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
 @media(max-width:900px){.alertflow{grid-template-columns:1fr 1fr}.report-card{grid-template-columns:1fr;gap:22px}.doc-mock{transform:none;max-width:430px}}
 @media(max-width:720px){.alertflow{grid-template-columns:1fr}.report-card{padding:18px}.tl:before{left:0}.tl-item{grid-template-columns:1fr;gap:4px;padding:0 0 20px 20px}.tl-item:before{left:-3px;top:6px}.tl-yr{text-align:left}.tl-item h3{font-size:13px}}
 
-:root{color-scheme:light;--bg:#f4f5f7;--surface:#fff;--surface-2:#eceef1;--ink:#17191d;--muted:#535b65;--quiet:#757d87;--line:#d9dde2;--green:#b4232c;--blue:#8e1b23;--warm:#343941;--max:1180px;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{color-scheme:light;--bg:#f4f5f7;--surface:#fff;--surface-2:#eceef1;--ink:#17191d;--muted:#535b65;--quiet:#757d87;--line:#d9dde2;--purple:#6b45b2;--purple-light:#a58bd5;--purple-deep:#4d2e83;--purple-wash:rgba(107,69,178,.08);--green:var(--purple);--blue:var(--purple);--warm:#343941;--max:1180px;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme='dark']{color-scheme:dark;--bg:#101017;--surface:#191923;--surface-2:#23232f;--ink:#f3f0f8;--muted:#c0bacb;--quiet:#a098ad;--line:#393443;--purple:#c0a3ff;--purple-light:#e1d4ff;--purple-deep:#7953c1;--purple-wash:rgba(192,163,255,.13);--green:var(--purple);--blue:var(--purple);--warm:#ded8e8}
 html{scroll-padding-top:90px}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.7 var(--sans)}
 body:before{display:none}
-.topbar{height:74px;background:rgba(244,245,247,.88);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+.topbar{height:var(--nav-h);background:rgba(244,245,247,.88);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
 .brand{font:600 19px var(--serif);letter-spacing:-.01em}
 .brand-mark{width:34px;height:34px;border:1px solid rgba(180,35,44,.35);background:#fff;color:var(--green);box-shadow:none;font-size:12px}
-.nav-links{gap:clamp(12px,1.8vw,25px);color:var(--muted);font:500 12px var(--sans);justify-content:flex-end}
+.nav-links{gap:clamp(8px,.75vw,12px);color:var(--muted);font:500 12px var(--sans);justify-content:flex-end}
 .nav-links a:hover,.nav-links a.active{color:var(--green);text-shadow:none}
 .nav-contact{border-color:var(--line);color:var(--ink);background:#fff;border-radius:999px;padding:9px 15px}
 .menu-toggle{border-color:var(--line);background:#fff;border-radius:50%}
@@ -221,7 +233,7 @@ body:before{display:none}
 .hero-aside{border:1px solid var(--line);border-radius:4px;background:var(--surface);padding:24px;box-shadow:0 24px 50px -38px rgba(20,22,26,.42)}
 .hero-aside:before{background:var(--green);box-shadow:none}
 .aside-top{color:var(--quiet);border-color:var(--line)}
-.status-dot{background:#24704d;box-shadow:none}
+.status-dot{background:var(--purple);box-shadow:none}
 .focus-list li{border-color:var(--line);color:var(--ink)}
 .focus-list span:last-child,.profile-meta small{color:var(--quiet)}
 .profile-meta div{border-color:var(--line)}
@@ -230,7 +242,7 @@ body:before{display:none}
 .stat{border-color:var(--line);background:var(--surface);backdrop-filter:none}
 .stat b{color:var(--green);font-family:var(--serif);font-weight:400;text-shadow:none}
 .stat span{color:var(--muted)}
-#prog{background:linear-gradient(90deg,#b4232c,#d16a55);box-shadow:0 0 12px rgba(180,35,44,.25)}
+#prog{background:linear-gradient(90deg,var(--purple-deep),var(--purple));box-shadow:0 0 12px var(--purple-wash)}
 .portrait-figure{border-bottom-color:var(--line)}
 .portrait-figure img{background:#f8f9fa;border-color:var(--line)}
 .portrait-label{color:var(--green)}
@@ -255,7 +267,7 @@ body:before{display:none}
 .path-step .k,.phase-k,.project-index,.project-link,.loop-badge,.rc-tag,.eth-k{color:var(--green)}
 .path-step strong,.skill-group h3,.project h3,.job h3,.ops-item h4,.phase h3,.focus-card h3,.tl-item h3{color:var(--ink)}
 .path-step small,.skill-group p,.job-meta,.project-kind,.focus-meta,.legend,.tl-yr{color:var(--quiet)}
-.path-step.now,.phase.now{border-color:rgba(180,35,44,.38);box-shadow:inset 2px 0 var(--green)}
+.path-step.now,.phase.now{border-color:color-mix(in srgb,var(--purple) 38%, transparent);box-shadow:inset 2px 0 var(--green)}
 .timeline{border-left-color:var(--line)}
 .job:before{background:var(--bg);border-color:var(--green);box-shadow:none}
 .job-org{color:var(--green)}
@@ -265,7 +277,7 @@ body:before{display:none}
 .tag,.skill-chip{border-color:var(--line);background:#f8f9fa;color:var(--muted)}
 .skill-chip.learning{border-color:#d8a2a5;background:#fbf3f3;color:#8e1b23}
 .legend span:before{border-color:var(--quiet)}
-.legend .l-blue:before{border-color:var(--green);background:rgba(180,35,44,.1)}
+.legend .l-blue:before{border-color:var(--green);background:var(--purple-wash)}
 .filters{gap:8px}
 .filter{border-color:var(--line);border-radius:999px;background:#fff;color:var(--muted);padding:9px 14px}
 .filter[aria-pressed="true"],.filter:hover{border-color:var(--green);background:var(--green);color:#fff}
@@ -275,7 +287,7 @@ body:before{display:none}
 .project p,.ops-item p,.loop-head p,.loop-note,.focus-card p,.phase p,.tl-item p,.report-card p{color:var(--muted)}
 .project .tags{padding-top:18px}
 .unity-card{border-color:var(--line);border-radius:3px;background:var(--surface)}
-.unity-card:after{border-color:rgba(180,35,44,.16)}
+.unity-card:after{border-color:color-mix(in srgb,var(--purple) 16%, transparent)}
 .unity-card:nth-child(2n):after{border-color:rgba(90,105,125,.18)}
 .unity-card p{color:var(--muted)}
 .edu-grid,.edu-top{gap:52px}
@@ -309,11 +321,11 @@ body:before{display:none}
 .rc-list li{color:var(--muted)}
 .rc-list li:before{color:var(--green)}
 .rc-note{color:var(--quiet)!important}
-.ethics{border-left-color:var(--green);background:#f9eeee}
+.ethics{border-left-color:var(--green);background:var(--purple-wash)}
 .ethics p{color:var(--muted)}
 .tl:before{background:linear-gradient(180deg,var(--green),var(--line))}
 .tl-item:before{background:var(--bg);border-color:var(--green)}
-.tl-item.now:before{background:var(--green);box-shadow:0 0 0 4px rgba(180,35,44,.1)}
+.tl-item.now:before{background:var(--green);box-shadow:0 0 0 4px var(--purple-wash)}
 .tl-item.next:before{border-color:var(--green)}
 .contact-details,.contact-row{border-color:var(--line)}
 .contact-row span:first-child,.contact-footnote{color:var(--quiet)}
@@ -323,11 +335,44 @@ body:before{display:none}
 #toTop{border-color:var(--line);background:var(--surface);border-radius:50%}
 .toast{background:var(--ink);border-color:var(--ink);color:#fff;border-radius:4px}
 .cv-box{border-color:var(--line);background:var(--surface)}
-@media(max-width:1150px){.menu-toggle{display:inline-grid;place-items:center}.nav-contact{display:none}.nav-links{position:fixed;top:var(--nav-h);left:0;right:0;display:none;max-height:calc(100vh - var(--nav-h));max-height:calc(100dvh - var(--nav-h));overflow-y:auto;z-index:60;background:var(--bg);padding:12px 18px 20px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(20,22,26,.12)}.nav-links.open{display:grid;min-height:calc(100vh - var(--nav-h));min-height:calc(100dvh - var(--nav-h));align-content:start}.nav-links a{display:flex;align-items:center;min-height:44px;border-bottom:1px solid var(--line)}}
+@media(max-width:1200px){.menu-toggle{display:inline-grid;place-items:center}.nav-contact{display:none}.nav-links{position:fixed;top:var(--nav-h);left:0;right:0;display:none;max-height:calc(100vh - var(--nav-h));max-height:calc(100dvh - var(--nav-h));overflow-y:auto;z-index:60;background:var(--bg);padding:12px 18px 20px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(20,22,26,.12)}.nav-links.open{display:grid;min-height:calc(100vh - var(--nav-h));min-height:calc(100dvh - var(--nav-h));align-content:start}.nav-links a{display:flex;align-items:center;min-height:44px;border-bottom:1px solid var(--line)}}
 @media(max-width:1000px){.nav-links.open{background:var(--bg)}}
 @media(max-width:900px){.hero{padding:70px 0 60px!important}}
 @media(max-width:720px){.hero{padding:70px 0 60px!important}.hero h1{font-size:clamp(48px,12vw,70px)!important;line-height:.98!important}.section{padding:74px 0}.section-head h2,.contact-title{font-size:clamp(40px,10vw,54px)}.stats{margin-bottom:-18px}}
 @media(max-width:420px){.brand{font-size:16px}.hero h1{font-size:47px}.section{padding:64px 0}}
+body{transition:background-color .3s,color .3s}
+body:before{display:block;z-index:0;opacity:.72;background-image:radial-gradient(ellipse at 86% 9%,rgba(107,69,178,.11),transparent 38%),radial-gradient(ellipse at 5% 72%,rgba(107,69,178,.035),transparent 32%);background-size:100% 100%;background-repeat:no-repeat;mask-image:none}
+.theme-toggle{width:40px;height:40px;flex:none;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);transition:border-color .2s,background-color .2s,color .2s,transform .3s}
+.theme-toggle:hover{border-color:var(--purple);background:var(--purple-wash);transform:rotate(-10deg)}
+.theme-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .moon-icon{display:block}
+.theme-toggle .sun-icon,.theme-toggle .sun-rays{display:none}
+.theme-toggle #themeToggleLabel{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.purple-focus{color:var(--purple);background:linear-gradient(100deg,var(--purple) 35%,var(--purple-light));background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.role-badges{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:-3px 0 16px}
+.role-badge{display:inline-flex;align-items:center;padding:7px 12px;border:1px solid var(--purple-deep);border-radius:999px;background:var(--purple-deep);color:#fff;font:600 9px/1.2 var(--mono);letter-spacing:.1em}
+.role-note{color:var(--quiet);font:500 9px/1.4 var(--mono);letter-spacing:.08em}
+.button.primary,.button.primary:hover{box-shadow:0 8px 26px var(--purple-wash)}
+.brand-mark{border-color:color-mix(in srgb,var(--purple) 35%, transparent);background:var(--surface)}
+.topbar{background:color-mix(in srgb,var(--bg) 88%, transparent)}
+.nav-contact,.menu-toggle,.button,.filter{background:var(--surface);color:var(--ink)}
+.filter[aria-pressed="true"],.filter:hover{background:var(--purple);color:#fff}
+.button.primary{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.button.primary:hover{background:var(--purple);border-color:var(--purple);color:#fff}
+.tag,.skill-chip,.method div,.alertflow .af,.certificate-card,.certificate-thumb,.status.next{background:var(--surface-2)}
+.ethics{background:var(--purple-wash)}
+@media(max-width:1200px){.theme-toggle{margin-left:auto}}
+:root[data-theme='dark'] body:before{opacity:1;background-image:radial-gradient(ellipse at 86% 9%,rgba(192,163,255,.16),transparent 42%),radial-gradient(ellipse at 5% 72%,rgba(131,91,201,.09),transparent 36%)}
+:root[data-theme='dark'] .topbar{background:color-mix(in srgb,var(--bg) 90%, transparent)}
+:root[data-theme='dark'] .brand-mark,:root[data-theme='dark'] .nav-contact,:root[data-theme='dark'] .menu-toggle,:root[data-theme='dark'] .button,:root[data-theme='dark'] .filter{background:var(--surface-2);color:var(--ink)}
+:root[data-theme='dark'] .button.primary{background:var(--purple-deep);border-color:var(--purple-deep);color:#fff}
+:root[data-theme='dark'] .button.primary:hover,:root[data-theme='dark'] .filter[aria-pressed='true'],:root[data-theme='dark'] .filter:hover{background:var(--purple);border-color:var(--purple);color:#17131f}
+:root[data-theme='dark'] .tag,:root[data-theme='dark'] .skill-chip,:root[data-theme='dark'] .method div,:root[data-theme='dark'] .alertflow .af,:root[data-theme='dark'] .certificate-card,:root[data-theme='dark'] .certificate-thumb,:root[data-theme='dark'] .status.next{background:var(--surface-2)}
+:root[data-theme='dark'] .status.done{color:#d9c8ff;border-color:#635087;background:#2c2440}
+:root[data-theme='dark'] .status.prog{color:#f0c77f;border-color:#6e5635;background:#332a1e}
+:root[data-theme='dark'] .toast{background:var(--surface-2);border-color:var(--line);color:var(--ink)}
+:root[data-theme='dark'] .theme-toggle .moon-icon{display:none}
+:root[data-theme='dark'] .theme-toggle .sun-icon,:root[data-theme='dark'] .theme-toggle .sun-rays{display:block}
 </style>
 </head>
 <body>
@@ -339,6 +384,10 @@ body:before{display:none}
       <div class="nav-links" id="navLinks">
         <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#security-projects">Projects</a><a href="#labs">Red &amp; Blue</a><a href="#triage">SOC Triage</a><a href="#forensics">Forensics &amp; RE</a><a href="#software">Software</a><a href="#education">Certifications</a><a href="#contact">Contact</a>
       </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch color theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon-icon" d="M20.4 15.1A8.3 8.3 0 0 1 8.9 3.6a8.6 8.6 0 1 0 11.5 11.5Z"/><circle class="sun-icon" cx="12" cy="12" r="4"/><path class="sun-rays" d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <span id="themeToggleLabel">Dark mode</span>
+      </button>
       <a class="nav-contact" href="#cv">RESUME ↓</a>
     </nav>
   </header>
@@ -347,7 +396,8 @@ body:before{display:none}
       <div class="hero-copy">
         <div class="eyebrow">Cybersecurity · Purple Teaming · Software Engineering</div>
         <div class="boot-sequence" aria-label="Portfolio connection sequence"><p><span class="prompt">&gt;</span> INITIALIZING PROFILE...</p><p><span class="prompt">&gt;</span> PATH: SOFTWARE → GAME DEV → SECURITY</p><p class="boot-success"><span class="prompt">&gt;</span> TARGET: PURPLE TEAM OPERATIONS</p><p><span class="prompt">&gt;</span> IDENTIFIED: MUZAMMIL JABBAR QURESHI</p></div>
-        <h1 id="hero-title">Cybersecurity Enthusiast <span class="accent">|</span><br>Aspiring Purple Team Operator</h1>
+        <h1 id="hero-title">Cybersecurity Enthusiast <span class="accent">|</span><br>Aspiring <span class="purple-focus">Purple Team Operator</span></h1>
+        <div class="role-badges" aria-label="Professional focus"><span class="role-badge">ETHICAL HACKER</span><span class="role-note">PURPLE TEAM OPERATOR · IN TRAINING</span></div>
         <p class="typed-line"><span class="typed-label">FOCUS /</span> <span id="typedText" aria-hidden="true">Purple Teaming</span><span class="type-caret" aria-hidden="true"></span><span class="sr-only">Focus areas: Purple Teaming, detection engineering, red team operations, digital forensics, reverse engineering.</span></p>
         <p class="hero-role">SOFTWARE ENGINEERING GRADUATE <span aria-hidden="true">·</span> RAWALPINDI, PAKISTAN</p>
         <p class="hero-intro">I am a Software Engineering graduate transitioning from game development into cybersecurity, with a strong interest in red teaming, blue team operations, digital forensics, reverse engineering and threat detection. My development background gave me a foundation in programming, debugging, application architecture and system analysis; through training, hands-on labs and internship work I am building practical skills in vulnerability assessment, network security, security monitoring and incident investigation. My long-term goal is to become a Purple Team Operator — connecting offensive technique with defensive detection and response.</p>
@@ -597,6 +647,20 @@ body:before{display:none}
   <script>
     const menuButton=document.querySelector('.menu-toggle');
     const navLinks=document.getElementById('navLinks');
+    const themeToggle=document.getElementById('themeToggle');
+    const themeToggleLabel=document.getElementById('themeToggleLabel');
+    const themeColor=document.querySelector('meta[name="theme-color"]');
+    const setTheme=(theme,persist=false)=>{
+      document.documentElement.dataset.theme=theme;
+      const nextTheme=theme==='dark'?'light':'dark';
+      themeToggle.setAttribute('aria-label',`Switch to ${nextTheme} mode`);
+      themeToggle.setAttribute('aria-pressed',String(theme==='dark'));
+      themeToggleLabel.textContent=`${nextTheme} mode`;
+      themeColor.content=theme==='dark'?'#101017':'#f4f5f7';
+      if(persist){try{localStorage.setItem('portfolio-theme',theme)}catch{}}
+    };
+    setTheme(document.documentElement.dataset.theme||'light');
+    themeToggle.addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark',true));
     menuButton.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Close navigation':'Open navigation');menuButton.textContent=open?'×':'☰'});
     navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation');menuButton.textContent='☰'}));
     document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.setAttribute('aria-pressed','false'));button.setAttribute('aria-pressed','true');const kind=button.dataset.filter;document.querySelectorAll('.project').forEach(card=>{card.hidden=kind!=='all'&&card.dataset.kind!==kind})}));
