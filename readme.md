@@ -23,7 +23,7 @@ SOFTWARE ENGINEERING GRADUATE · RAWALPINDI, PAKISTAN
 
 I'm a Software Engineering graduate with professional experience in Unity Game Development, programming instruction, and cybersecurity training. My primary career focus is Cybersecurity, particularly Red Teaming, Offensive Security, Ethical Hacking, and Penetration Testing. I enjoy understanding how digital systems work, identifying vulnerabilities, and continuously developing practical security skills.
 
-[Explore security work ↘](#security-projects)[View experience ↘](#experience)[GitHub ↗](https://github.com/Legendboy7)[LinkedIn ↗](https://www.linkedin.com/in/muzammil-jabbar-qureshi-605883275/)
+[Explore security work ↘](#security-projects)[View experience ↘](#experience)[GitHub ↗](https://github.com/TheCyberMuzammilQureshi)[LinkedIn ↗](https://www.linkedin.com/in/muzammil-jabbar-qureshi-605883275/)
 
 PROFILE / FOCUSMQ—01
 
@@ -439,7 +439,7 @@ Email[mjparkur@gmail.com](mailto:mjparkur@gmail.com)
 
 LinkedIn[linkedin.com/in/muzammil-jabbar-qureshi](https://www.linkedin.com/in/muzammil-jabbar-qureshi-605883275/)
 
-GitHub[github.com/Legendboy7](https://github.com/Legendboy7)
+GitHub[github.com/TheCyberMuzammilQureshi](https://github.com/TheCyberMuzammilQureshi)
 
 CV[Download PDF ↓](#cv)
 
@@ -455,6 +455,6 @@ A two-page PDF with my experience, education, skills and languages.
 
 Cybersecurity · Software Engineering · Unity development
 
-MUZAMMIL JABBAR QURESHI · RAWALPINDI, PAKISTAN[GITHUB](https://github.com/Legendboy7) · [LINKEDIN](https://www.linkedin.com/in/muzammil-jabbar-qureshi-605883275/) · [BACK TO TOP ↑](#home)
+MUZAMMIL JABBAR QURESHI · RAWALPINDI, PAKISTAN[GITHUB](https://github.com/TheCyberMuzammilQureshi) · [LINKEDIN](https://www.linkedin.com/in/muzammil-jabbar-qureshi-605883275/) · [BACK TO TOP ↑](#home)
 
 Certificate enlarged
